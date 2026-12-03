@@ -11,20 +11,20 @@ class Goneat < Formula
     depends_on arch: :arm64
 
     on_arm do
-      url "https://github.com/fulmenhq/goneat/releases/download/v0.6.9/goneat_v0.6.9_darwin_arm64.tar.gz"
-      sha256 "ab929c33c94c060e1f7a2e1d8a6b0ee6f6a88f81c83c9bb5834b05eb33985813"
+      url "https://github.com/fulmenhq/goneat/releases/download/v0.6.10/goneat_v0.6.10_darwin_arm64.tar.gz"
+      sha256 "23e9f80660653ea90bee088b21e5e57821c01cfdcb9ddc77d2e1692e26742677"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/fulmenhq/goneat/releases/download/v0.6.9/goneat_v0.6.9_linux_amd64.tar.gz"
-      sha256 "a7b5fa84130fdf39a110fc25d37429abe292a58426ed776aaaec38b0ac0fbe46"
+      url "https://github.com/fulmenhq/goneat/releases/download/v0.6.10/goneat_v0.6.10_linux_amd64.tar.gz"
+      sha256 "3b1d73ba43f40469ffd75cc12bcc4e9105f8dfa0059c13c31ca7d9ea73240042"
     end
 
     on_arm do
-      url "https://github.com/fulmenhq/goneat/releases/download/v0.6.9/goneat_v0.6.9_linux_arm64.tar.gz"
-      sha256 "c488d78088473f7f918ad98017d9b64085dfc46170ec34bfc41e6aa7b8baec85"
+      url "https://github.com/fulmenhq/goneat/releases/download/v0.6.10/goneat_v0.6.10_linux_arm64.tar.gz"
+      sha256 "c071dc86f14b81b2987b7e22b1df2582095aa11d02de8d9cb540ae31a06a86c5"
     end
   end
 
